@@ -14,4 +14,4 @@
 
 ## ✨ Extras
 
-- [🛠️ Cómo Contribuir](Contribuir)
+- [<3 Gracias](Gracias)
