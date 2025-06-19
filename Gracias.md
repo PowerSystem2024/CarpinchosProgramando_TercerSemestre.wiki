@@ -23,7 +23,7 @@ Porque entre commits, clases y juegos… también construimos comunidad.
 
 ---
 
-## 🦫 Equipo Carpinchos Programando
+## ![carpincho](https://github.com/user-attachments/assets/34c61984-7f45-403c-a3ae-a57dd16a27bf) Equipo Carpinchos Programando
 
 > Un grupo lleno de ideas, ganas, humor, debate, y soluciones.  
 > Aprendimos a colaborar, a escuchar, a compartir herramientas y a no rendirnos.  
