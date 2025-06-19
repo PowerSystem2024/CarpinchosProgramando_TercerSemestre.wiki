@@ -1,4 +1,3 @@
----
 
 **📘 Carpinchos Programando – Tercer Semestre**  
 🦫 Repositorio formativo colaborativo para la materia *Programación III*.  
