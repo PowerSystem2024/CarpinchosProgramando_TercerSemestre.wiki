@@ -1,7 +1,7 @@
 # 📘 Índice
 
 - [🏠 Inicio](Home)
-- [📜 Historial](Historial de trabajo)
+- [📜 Historial](Historial de Trabajo)
 - [📂 Estructura del Repositorio](Estructura)
 
 ## 🖥️ Guías por Lenguaje
