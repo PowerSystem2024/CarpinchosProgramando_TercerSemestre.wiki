@@ -1,4 +1,6 @@
-# 🎀 Mural de Cierre – Gracias por este viaje
+# Gracias por este viaje
+
+![Descripción de la imagen](https://github.com/MerAtim/UTN-Tercer-Semestre/blob/main/assets/GRACIAS.png)
 
 Este espacio es un recordatorio de todo lo que hicimos, aprendimos y compartimos.  
 Porque entre commits, clases y juegos… también construimos comunidad.
