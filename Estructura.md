@@ -1,3 +1,5 @@
+![Estructura del Repositorio](https://github.com/MerAtim/UTN-Tercer-Semestre/blob/main/assets/organizando.png)
+
 # 📂 Estructura del Repositorio
 
 Este repositorio tiene los contenidos desarrollados a lo largo del semestre para la materia **Programación III**. La organización está pensada para facilitar el acceso a cada lenguaje, tareas prácticas y proyectos interactivos.
