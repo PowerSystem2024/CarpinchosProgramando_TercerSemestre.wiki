@@ -1,4 +1,6 @@
-# 📜 Línea de Tiempo – Clases y Proyectos
+![Organizacion Proyectos](https://github.com/MerAtim/UTN-Tercer-Semestre/blob/main/assets/proyectos.png)
+
+# 📜 Clases y Proyectos
 
 Este documento resume la evolución del trabajo a lo largo del semestre, organizada por lenguaje y tipo de proyecto. Cada clase o funcionalidad está identificada por etiquetas (`tags`) que facilitan la navegación entre commits.
 
@@ -14,6 +16,8 @@ Este documento resume la evolución del trabajo a lo largo del semestre, organiz
 - `Clase8-Java` – Docker - Manejo Excepciones
 - `Clase9-Java` – Métodos, lambdas, estructura switch
 - `Clase10-Java` – App funcional - Listado Personas
+- `Clase11-a-Java` – Armado de Base de datos "estudiante"
+- `Clase11-b-Java` – Clase DAO con CRUD de estudiantes en base de datos. Create, Read, Update and Delete
 
 ---
 
@@ -48,17 +52,16 @@ Este documento resume la evolución del trabajo a lo largo del semestre, organiz
 
 ## 🔧 Tareas Especiales
 
-- `Clase01` – Actividad inicial
-- `Salto Del Caballo` – Ejercicio lógico
+- `Clase01` – Preguntas sobre DOM y manejo de documentación HTML
 
 ---
 
 ## 🎮 Juegos
 
 - `Juego - Piedra Papel Tijera`
-- `Las Torres De Hanoi` – Juego completo con funciones
 - `N Reinas` – Juego completo con funciones
 - `El Tour del Caballo` – Juego completo con funciones
+- `Las Torres De Hanoi` – Juego completo con funciones
 - `La Leyenda De Aang` – Iteraciones con mejoras en reglas, botones, secciones y errores visuales
 
 ---
@@ -66,3 +69,11 @@ Este documento resume la evolución del trabajo a lo largo del semestre, organiz
 ## 🔄 Eventos de colaboración
 
 - Múltiples `Merge branch 'main'` mostrando integración de cambios desde forks
+- Wiki de los dos repositorios
+- Tags
+- Pull requests
+- Armado del proyecto
+  - Isuues
+  - Milestones
+  - Labels
+  - Releases
